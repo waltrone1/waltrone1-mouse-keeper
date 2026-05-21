@@ -1,5 +1,14 @@
 # waltrone1 Mouse-Keeper
 
+<p>
+  <a href="https://github.com/waltrone1/waltrone1-mouse-keeper/releases/latest">
+    <img alt="GitHub Release" src="https://img.shields.io/github/v/release/waltrone1/waltrone1-mouse-keeper?label=GitHub%20Release">
+  </a>
+  <a href="https://apps.microsoft.com/detail/9nzjqszqbdkh">
+    <img alt="Microsoft Store" src="https://img.shields.io/badge/Microsoft%20Store-Download-blue?logo=microsoft">
+  </a>
+</p>
+
 **waltrone1 Mouse-Keeper** is a free Windows utility by **WALTRONE**.
 
 It helps keep a Windows PC active during long-running tasks by reducing interruptions caused by standby, idle state or screensaver behavior.
@@ -69,7 +78,19 @@ Current version:
 
 ## Download
 
-You can download the latest release from the GitHub Releases section.
+<p>
+  <a href="https://apps.microsoft.com/detail/9nzjqszqbdkh">
+    <img alt="Download waltrone1 Mouse-Keeper from the Microsoft Store" src="https://img.shields.io/badge/Microsoft%20Store-Download-blue?logo=microsoft">
+  </a>
+  <a href="https://github.com/waltrone1/waltrone1-mouse-keeper/releases/latest">
+    <img alt="Download the latest GitHub Release" src="https://img.shields.io/github/v/release/waltrone1/waltrone1-mouse-keeper?label=GitHub%20Release">
+  </a>
+</p>
+
+You can download **waltrone1 Mouse-Keeper** from the Microsoft Store or from the GitHub Releases section.
+
+- [Download from the Microsoft Store](https://apps.microsoft.com/detail/9nzjqszqbdkh)
+- [Download the latest GitHub Release](https://github.com/waltrone1/waltrone1-mouse-keeper/releases/latest)
 
 A Gumroad download page may also be available for users who prefer a simple download option or want to support the project voluntarily.
 
