@@ -1,14 +1,14 @@
 # waltrone1 Mouse-Keeper
 
 <p>
-  <a href="https://apps.microsoft.com/detail/9nzjqszqbdkh" style="text-decoration: none;">
-    <img alt="Microsoft Store" src="https://img.shields.io/badge/Microsoft%20Store-Download-blue?logo=microsoft">
+  <a href="https://apps.microsoft.com/detail/9nzjqszqbdkh">
+    <img alt="Microsoft Store" src="https://img.shields.io/badge/Microsoft%20Store-Download-blue?logo=microsoft" border="0" />
   </a>
-  <a title="waltrone1-mouse-keeper, Download bei heise" href="https://www.heise.de/download/product/waltrone1-mouse-keeper" style="text-decoration: none;">
-    <img alt="waltrone1-mouse-keeper, Download bei heise" title="waltrone1-mouse-keeper, Download bei heise" src="https://www.heise.de/software/icons/download_logo2.png" height="20" />
+  <a title="waltrone1-mouse-keeper, Download bei heise" href="https://www.heise.de/download/product/waltrone1-mouse-keeper">
+    <img alt="waltrone1-mouse-keeper, Download bei heise" title="waltrone1-mouse-keeper, Download bei heise" src="https://www.heise.de/software/icons/download_logo2.png" height="20" border="0" />
   </a>
-  <a href="https://github.com/waltrone1/waltrone1-mouse-keeper/releases/latest" style="text-decoration: none;">
-    <img alt="GitHub Release" src="https://img.shields.io/github/v/release/waltrone1/waltrone1-mouse-keeper?label=GitHub%20Release">
+  <a href="https://github.com/waltrone1/waltrone1-mouse-keeper/releases/latest">
+    <img alt="GitHub Release" src="https://img.shields.io/github/v/release/waltrone1/waltrone1-mouse-keeper?label=GitHub%20Release" border="0" />
   </a>
 </p>
 
@@ -82,18 +82,18 @@ Current version:
 ## Download
 
 <p>
-  <a href="https://apps.microsoft.com/detail/9nzjqszqbdkh?mode=direct" style="text-decoration: none;">
-    <img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Microsoft Store" height="52">
+  <a href="https://apps.microsoft.com/detail/9nzjqszqbdkh?mode=direct">
+    <img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Microsoft Store" height="52" border="0" />
   </a>
-  <a title="waltrone1-mouse-keeper, Download bei heise" href="https://www.heise.de/download/product/waltrone1-mouse-keeper" style="text-decoration: none;">
-    <img alt="waltrone1-mouse-keeper, Download bei heise" title="waltrone1-mouse-keeper, Download bei heise" src="https://www.heise.de/software/icons/download_logo2.png" height="52" />
+  <a title="waltrone1-mouse-keeper, Download bei heise" href="https://www.heise.de/download/product/waltrone1-mouse-keeper">
+    <img alt="waltrone1-mouse-keeper, Download bei heise" title="waltrone1-mouse-keeper, Download bei heise" src="https://www.heise.de/software/icons/download_logo2.png" height="52" border="0" />
   </a>
-  <a href="https://github.com/waltrone1/waltrone1-mouse-keeper/releases/latest" style="text-decoration: none;">
-    <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="GitHub waltrone1 Mouse-Keeper" height="52">
+  <a href="https://github.com/waltrone1/waltrone1-mouse-keeper/releases/latest">
+    <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="GitHub waltrone1 Mouse-Keeper" height="52" border="0" />
   </a>
 </p>
 
-You can download **waltrone1 Mouse-Keeper** from the GitHub Releases section, the Microsoft Store or heise Download.
+You can download **waltrone1 Mouse-Keeper** from the Microsoft Store, heise Download or the GitHub Releases section.
 
 A Gumroad download page may also be available for users who prefer a simple download option or want to support the project voluntarily.
 
