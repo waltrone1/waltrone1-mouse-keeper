@@ -1,12 +1,34 @@
 # WALTRONE Mouse Keeper
 
-**Software. With character.**
+**Software. With character. | Software. Mit Charakter.**
 
 Powerful · Simple · Secure · Independent · Connected
 
 [![Microsoft Store](https://img.shields.io/badge/Microsoft-Store-blue?logo=microsoft)](https://apps.microsoft.com/detail/9NZJQSZQBDKH)
 [![GitHub Release](https://img.shields.io/github/v/release/waltrone1/waltrone1-mouse-keeper)](https://github.com/waltrone1/waltrone1-mouse-keeper/releases/latest)
 [![Website](https://img.shields.io/badge/Website-waltrone.de-black)](https://waltrone.de/)
+
+---
+
+## Screenshots
+
+### Modern design · Modernes Design
+
+![WALTRONE Mouse Keeper Multicolor](screenshots/01_Multicolor.png)
+
+### Personalization · Individuelle Gestaltung
+
+| Red | Blue | Android Green |
+| :---: | :---: | :---: |
+| ![Red](screenshots/03_Red.png) | ![Blue](screenshots/04_Blue.png) | ![Android Green](screenshots/05_Android_Green.png) |
+
+| Purple | Golden Yellow |
+| :---: | :---: |
+| ![Purple](screenshots/06_Purple.png) | ![Golden Yellow](screenshots/07_Golden_Yellow.png) |
+
+### Settings · Einstellungen
+
+![WALTRONE Mouse Keeper Settings](screenshots/02_Settings.png)
 
 ---
 
@@ -20,6 +42,7 @@ WALTRONE Mouse Keeper is a lightweight Windows utility designed to help keep you
 - Optional automatic mouse clicks
 - Session timer
 - Modern and customizable user interface
+- Multiple color themes
 - Light and dark appearance
 - Native Windows system tray integration
 - German and English language support
@@ -58,6 +81,7 @@ WALTRONE Mouse Keeper ist ein schlankes Windows-Werkzeug, das dabei hilft, den P
 - Optionale automatische Mausklicks
 - Sitzungstimer
 - Moderne und anpassbare Benutzeroberfläche
+- Verschiedene Farbschemata
 - Helles und dunkles Design
 - Native Windows-Systemtray-Integration
 - Deutsche und englische Benutzeroberfläche
