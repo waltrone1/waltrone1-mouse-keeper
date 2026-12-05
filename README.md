@@ -12,23 +12,17 @@ Powerful · Simple · Secure · Independent · Connected
 
 ## Screenshots
 
-### Modern design · Modernes Design
+### Main overview · Hauptübersicht
 
-![WALTRONE Mouse Keeper Multicolor](screenshots/01_Multicolor.png)
+| Multicolor | Settings |
+| :---: | :---: |
+| ![Multicolor](screenshots/01_Multicolor.png) | ![Settings](screenshots/02_Settings.png) |
 
 ### Personalization · Individuelle Gestaltung
 
 | Red | Blue | Android Green |
 | :---: | :---: | :---: |
 | ![Red](screenshots/03_Red.png) | ![Blue](screenshots/04_Blue.png) | ![Android Green](screenshots/05_Android_Green.png) |
-
-| Purple | Golden Yellow |
-| :---: | :---: |
-| ![Purple](screenshots/06_Purple.png) | ![Golden Yellow](screenshots/07_Golden_Yellow.png) |
-
-### Settings · Einstellungen
-
-![WALTRONE Mouse Keeper Settings](screenshots/02_Settings.png)
 
 ---
 
@@ -106,7 +100,7 @@ Diese Maßnahmen reduzieren Sicherheits- und Wartungsrisiken, garantieren jedoch
 
 Microsoft-Store-Installationen unterstützen native Store-Updates. Klassische Installationen unterstützen WinGet-Updates nach Freigabe der entsprechenden Paketversion.
 
-Der klassische Installer ist derzeit nicht digital signiert. Windows SmartScreen kann einen Warnhinweis anzeigen.
+Der klassische Installer ist derzeit nicht digital signiert. Windows SmartScreen kann deshalb einen Warnhinweis anzeigen.
 
 ---
 
