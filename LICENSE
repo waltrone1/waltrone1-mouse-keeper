@@ -2,29 +2,88 @@ WALTRONE Community License
 
 Copyright (c) 2026 WALTRONE / waltrone1
 
-Project:
-waltrone1 Mouse-Keeper
+Project: WALTRONE Mouse Keeper
 
-This software is made available for personal, educational, internal and administrative use.
+Official website: https://waltrone.de/
+
+### 1. Permitted use
+
+This software is made available free of charge for personal, educational, internal business and administrative use.
 
 You may:
-- use the software for free
-- view the source code
-- modify it for personal or internal use
-- use it internally on your own or authorized systems
 
-You may not:
-- sell this software
-- rebrand this software
-- redistribute modified versions as your own product
-- publish this software under another name
-- use this software or its source code as part of a paid commercial product or service
-- remove author, copyright, WALTRONE branding or license notices
+- Use the software free of charge.
+- Use the software internally within companies and organizations.
+- View and inspect the publicly available source code.
+- Modify the source code for personal or internal use.
+- Install and use the software on your own or authorized systems.
 
-Commercial resale, rebranding, redistribution of modified versions or integration into paid products or services requires written permission from the author.
+### 2. Restrictions
 
-This software is provided "as is", without warranty of any kind.
+Without prior written permission from WALTRONE, you may not:
 
-Use it at your own risk.
+- Sell or commercially resell this software.
+- Rebrand the software.
+- Publish the software under another product name.
+- Redistribute modified versions as your own product.
+- Integrate the software or its source code into paid commercial products or services.
+- Remove author, copyright, WALTRONE branding or license notices.
 
-The author is not responsible for data loss, system issues, unintended clicks, interrupted workflows, policy violations or damages caused by the use of this software.
+Free internal business use remains expressly permitted.
+
+### 3. Distribution
+
+Official distribution channels include:
+
+- Microsoft Store
+- GitHub Releases
+- WinGet Community Repository
+- Official WALTRONE website
+
+Distribution through other channels requires permission from WALTRONE unless otherwise permitted by applicable law.
+
+### 4. Third-party components
+
+This license applies to the original WALTRONE software and source code.
+
+Third-party libraries, dependencies and runtime components remain subject to their respective licenses.
+
+Their copyright notices, license terms and applicable redistribution rights remain unaffected by this license.
+
+### 5. Responsible use
+
+The software must only be used on systems where the user is authorized to operate it.
+
+Users are responsible for complying with applicable laws, organizational policies and workplace regulations.
+
+Automated mouse movements and clicks should only be used where such activity is appropriate and permitted.
+
+### 6. Warranty and liability
+
+To the extent permitted by applicable law, the software is provided "AS IS", without warranties of any kind, express or implied.
+
+Use of the software is at the user's own risk.
+
+To the extent permitted by applicable law, WALTRONE shall not be liable for data loss, system issues, unintended clicks, interrupted workflows, policy violations or other damages resulting from the use of this software.
+
+Nothing in this license excludes or limits liability or statutory rights that cannot lawfully be excluded or limited.
+
+### 7. Intellectual property
+
+All rights to the original WALTRONE software, branding, logos and product identity remain with their respective rights holders.
+
+Rights not expressly granted under this license are reserved, subject to applicable law and third-party license terms.
+
+### 8. Contact and permissions
+
+For commercial licensing, redistribution permissions, partnerships or other inquiries, please contact WALTRONE through the official website:
+
+https://waltrone.de/
+
+---
+
+WALTRONE
+
+Software. Mit Charakter.
+
+Powerful. Simple. Secure. Independent. Connected.
