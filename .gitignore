@@ -1,53 +1,106 @@
+# ==================================================
+# WALTRONE Mouse Keeper
+# Powerful. Simple. Secure. Independent. Connected.
+# ==================================================
+
 # Python cache
 __pycache__/
 *.py[cod]
 *$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
 
 # Virtual environments
 venv/
 .venv/
 env/
 ENV/
+.venv*/
+
+# Python packaging
+*.egg-info/
+.eggs/
 
 # Build output
 build/
 dist/
 release/
 releases/
-*.egg-info/
+RELEASE_*/
+.release-stage-*/
 
 # Executables and release packages
 *.exe
 *.msi
+*.msix
+*.msixbundle
+*.msixupload
+*.appx
+*.appxbundle
 *.zip
 *.7z
 *.rar
 
+# Local security and build evidence
+security_evidence/
+BUILD_REPORT.txt
+WINDOWS_BUILD_SMOKE.txt
+CVE_AUDIT.json
+AUDIT_STATUS.json
+
+# Credentials and private keys
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.key
+*.pem
+credentials.json
+secrets.json
+*.local.json
+
+# Local application settings
+config.json
+settings.json
+window_position.json
+
 # Logs
 *.log
 
-# Temporary files
+# Temporary files and backups
 *.tmp
 *.temp
 *.bak
 *.old
+*.backup
+*.swp
+*.swo
+*~
 
-# OS files
+# Operating system files
 .DS_Store
 Thumbs.db
 desktop.ini
 
-# IDE / editor files
+# IDE and editor files
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# PyInstaller / py2exe output
-*.spec
-*.manifest
-
-# Local config / runtime files
-config.json
-settings.json
-*.local.json
+# ==================================================
+# Keep essential project files under version control:
+#
+# - Python source code
+# - PyInstaller .spec files
+# - Application manifests
+# - Installer templates
+# - Build and release scripts
+# - Dependency requirements
+# - Automated tests
+# - License texts and third-party notices
+# - Application icons and screenshots
+# - Documentation and release notes
+# ==================================================
